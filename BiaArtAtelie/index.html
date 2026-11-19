@@ -6,92 +6,111 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Bia Art'Ateliê - Papelaria personalizada, criativa e feita com carinho.">
+
     <title>Bia Art'Ateliê | Papelaria Personalizada</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>   
-
-    <header id="cabecalho">
-
-        <div class="logo">
-            <a href="#inicio">
-                Bia Art'Ateliê
-            </a>
-        </div>
-
-        <nav>
-            <ul>
-                <li>
-                    <a href="#inicio">Início</a>
-                </li>
-
-                <li>
-                    <a href="#produtos">Produtos</a>
-                </li>
-
-                <li>
-                    <a href="#diferenciais">Diferenciais</a>
-                </li>
-
-                <li>
-                    <a href="#contato">Contato</a>
-                </li>
-            </ul>
-        </nav>
-
-       
-        <a
-            href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="botao-pedido">
-
-            Fazer Pedido
-
-        </a>
-
-    </header>
+<body>
 
     <main>
 
+        <!-- SEÇÃO INÍCIO -->
 
-        <section id="inicio">
+        <section id="inicio" class="inicio">
 
-            <div class="inicio-conteudo">
+            <!-- CABEÇALHO SOBRE A IMAGEM -->
 
-                <h1>Bia Art'Ateliê</h1>
+            <header id="cabecalho">
 
-                <h2>Papelaria Personalizada</h2>
+                <nav class="navegacao">
 
-                <p>
-                    Encantando momentos especiais com
-                    papelaria criativa, de qualidade
-                    e feita com muito carinho!
-                </p>
+                    <button
+                        class="menu-mobile"
+                        id="menu-mobile"
+                        aria-label="Abrir menu"
+                        aria-expanded="false">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </button>
+
+                    <ul id="menu">
+
+                        <li>
+                            <a href="#produtos">Produtos</a>
+                        </li>
+
+                        <li>
+                            <a href="#diferenciais">Diferenciais</a>
+                        </li>
+
+                        <li>
+                            <a href="#depoimentos">Depoimentos</a>
+                        </li>
+
+                        <li>
+                            <a href="#contato">Contato</a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+                <!-- BOTÃO WHATSAPP -->
 
                 <a
-                    href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+                    href="https://wa.me/5561992735153?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20produtos%20da%20Bia%20Art%27Ateli%C3%AA."
                     target="_blank"
                     rel="noopener noreferrer"
                     class="botao-pedido">
+
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="21"
+                        height="21"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true">
+
+                        <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8
+                        8.5 8.5 0 0 1-7.6 4.7
+                        8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7
+                        a8.4 8.4 0 0 1-.9-3.8
+                        8.5 8.5 0 0 1 4.7-7.6
+                        8.4 8.4 0 0 1 3.8-.9h.5
+                        a8.5 8.5 0 0 1 8 8z">
+                        </path>
+
+                    </svg>
 
                     Fazer Pedido
 
                 </a>
 
-            </div>
+            </header>
 
-            <div class="inicio-imagem">
+            <!-- IMAGEM PRINCIPAL -->
+
+            <div class="banner-inicio">
 
                 <img
-                    src="assets/artesa.png"
-                    alt="Ilustração da artesã Bia">
+                    src="assets/bannerInicio.png"
+                    alt="Bia Art'Ateliê - Papelaria personalizada">
 
             </div>
 
         </section>
+
+
 
 
         <section id="produtos">
@@ -101,43 +120,48 @@
             <div class="produtos-container">
 
                 <article class="produto">
-                    <img
-                        src="assets/topos-bolo.png"
+
+                    <img src="assets/topos.png"
                         alt="Topos de bolo personalizados">
 
                     <h3>Topos de Bolo</h3>
+
                 </article>
 
                 <article class="produto">
-                    <img
-                        src="assets/caixas.png"
+
+                    <img src="assets/caixas.png"
                         alt="Caixas personalizadas">
 
                     <h3>Caixas Personalizadas</h3>
+
                 </article>
 
                 <article class="produto">
-                    <img
-                        src="assets/kits-festa.png"
+
+                    <img src="assets/kits-festa.png"
                         alt="Kits festa completos">
 
                     <h3>Kits Festa</h3>
+
                 </article>
 
                 <article class="produto">
-                    <img
-                        src="assets/lembrancinhas.png"
+
+                    <img src="assets/lembrancinhas.png"
                         alt="Lembrancinhas personalizadas">
 
                     <h3>Lembrancinhas</h3>
+
                 </article>
 
                 <article class="produto">
-                    <img
-                        src="assets/chaveiros.png"
+
+                    <img src="assets/chaveiros.png"
                         alt="Chaveiros personalizados">
 
                     <h3>Chaveiros</h3>
+
                 </article>
 
             </div>
@@ -160,6 +184,7 @@
         </section>
 
 
+        <!-- SEÇÃO DIFERENCIAIS -->
 
         <section id="diferenciais">
 
@@ -190,10 +215,30 @@
         </section>
 
 
+        <!-- SEÇÃO DEPOIMENTOS -->
+
+        <section id="depoimentos">
+
+            <h2>O que dizem nossos clientes?</h2>
+
+            <p class="depoimentos-intro">
+                Cada detalhe é preparado com carinho
+                para tornar seus momentos especiais.
+            </p>
+
+            <!-- Adicione aqui os depoimentos reais dos clientes -->
+
+        </section>
+
+
+        <!-- SEÇÃO CONTATO -->
+
         <section id="contato">
 
-            <h2>Momentos especiais merecem
-                detalhes especiais!</h2>
+            <h2>
+                Momentos especiais merecem
+                detalhes especiais!
+            </h2>
 
             <div class="ocasioes">
 
@@ -225,12 +270,12 @@
             </div>
 
             <a
-                href="https://wa.me/5561999999999?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+                href="https://wa.me/5561992735153?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido."
                 target="_blank"
                 rel="noopener noreferrer"
                 class="botao-whatsapp">
 
-                Faça seu pedido pelo WhatsApp
+                Fazer pedido pelo WhatsApp
 
             </a>
 
@@ -239,14 +284,12 @@
     </main>
 
 
+    <!-- RODAPÉ -->
+
     <footer>
 
         <div class="footer-logo">
-
-            <a href="#inicio">
-                Bia Art'Ateliê
-            </a>
-
+            <a href="#inicio">Bia Art'Ateliê</a>
         </div>
 
         <div class="footer-instagram">
@@ -265,7 +308,7 @@
         <div class="footer-whatsapp">
 
             <a
-                href="https://wa.me/5561992735153?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido."
+                href="https://wa.me/5561992735153"
                 target="_blank"
                 rel="noopener noreferrer">
 
@@ -283,3 +326,4 @@
 </body>
 
 </html>
+
