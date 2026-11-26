@@ -49,6 +49,9 @@ a {
    CABEÇALHO E NAVEGAÇÃO
 ===================================== */
 
+
+/* CABEÇALHO */
+
 #cabecalho {
     position: absolute;
     top: 0;
@@ -73,6 +76,7 @@ a {
     color: #76234f;
     font-size: 16px;
     font-weight: bold;
+    text-decoration: none;
     transition: 0.3s;
 }
 
@@ -80,6 +84,42 @@ a {
     color: #e83291;
 }
 
+
+/* MENU MOBILE */
+
+@media (max-width: 768px) {
+
+    #cabecalho {
+        justify-content: center;
+        padding: 15px 10px;
+    }
+
+    .menu-mobile {
+        display: none !important;
+    }
+
+    .navegacao {
+        width: 100%;
+    }
+
+    .navegacao ul {
+        display: flex !important;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navegacao a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+}
 
 /* BOTÃO FAZER PEDIDO */
 
