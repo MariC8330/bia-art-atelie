@@ -1,4 +1,3 @@
-
 /* =====================================
    CONFIGURAÇÕES GERAIS
 ===================================== */
@@ -175,12 +174,12 @@ a {
    SEÇÕES GERAIS
 ===================================== */
 
-section:not(.inicio):not(#qualidades):not(#diferenciais) {
+section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) {
     padding: 80px 8%;
     scroll-margin-top: 20px;
 }
 
-section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
+section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     text-align: center;
     color: #a52c70;
     font-size: 32px;
@@ -192,7 +191,7 @@ section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
    PRODUTOS
 ===================================== */
 
-#produtos h2 {
+#servicos h2 {
     font-family: 'Great Vibes', cursive !important;
     color: #76234f !important;
     font-size: 60px !important;
@@ -342,9 +341,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
     gap: 18px;
 }
 
-
-/* CADA FRASE */
-
 .lista-diferenciais li {
     display: flex;
     flex-direction: row;
@@ -363,9 +359,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
     text-align: left;
     line-height: 1.2;
 }
-
-
-/* BORBOLETAS */
 
 .lista-diferenciais li img {
     position: static;
@@ -409,53 +402,52 @@ section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
 
 
 /* =====================================
-   DEPOIMENTOS
-===================================== */
-
-#depoimentos {
-    font-family: 'Great Vibes', cursive !important;
-    color: #76234f !important;
-    font-size: 60px !important;
-    font-weight: normal;
-    text-align: center;
-    background-color: #fff8fc;
-}
-
-.depoimentos-intro {
-    font-size: 17px;
-    line-height: 1.7;
-    font-family: Arial;
-}
-
-
-/* =====================================
    CONTATO
 ===================================== */
 
 #contato {
     text-align: center;
-    background-color: #fce8f3;
+    background-color: #fff8fc;
+    padding: 30px 4%;
 }
 
-.ocasioes {
+
+/* TÍTULO */
+
+#contato .titulo-contato {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 8vw, 60px);
+    font-weight: normal;
+    line-height: 1.2;
+    color: #9400b8;
+    text-align: center;
+    margin: 20px 0 80px;
+}
+
+
+/* FOTOS */
+
+.contato-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto 45px;
+
     display: flex;
     justify-content: center;
+    align-items: stretch;
     flex-wrap: wrap;
-    gap: 35px;
-    margin-bottom: 40px;
+    gap: 25px;
 }
 
-.ocasiao {
-    text-align: center;
+.contato-container .produto {
+    flex: 0 1 200px;
 }
 
-.ocasiao span {
-    font-size: 40px;
-}
-
-.ocasiao p {
-    margin-top: 10px;
-    font-weight: bold;
+.contato-container .produto img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
 }
 
 
@@ -475,7 +467,7 @@ section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
 }
 
 .botao-whatsapp:hover {
-    background-color: #c92377;
+    background-color: #d11171;
 }
 
 .botao-whatsapp i {
@@ -587,11 +579,11 @@ footer a:hover {
 
     /* SEÇÕES */
 
-    section:not(.inicio):not(#qualidades):not(#diferenciais) {
+    section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) {
         padding: 55px 5%;
     }
 
-    section:not(.inicio):not(#qualidades):not(#diferenciais) h2 {
+    section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
         font-size: 25px;
     }
 
@@ -648,7 +640,6 @@ footer a:hover {
     .lista-diferenciais li img {
         width: 48px;
         height: 45px;
-        left: -40px;
     }
 
     .diferenciais-imagem {
@@ -659,13 +650,97 @@ footer a:hover {
     }
 
 
+    /* CONTATO */
+
+    #contato {
+        padding: 25px 5%;
+    }
+
+    #contato .titulo-contato {
+        font-size: clamp(42px, 8vw, 55px);
+        margin-bottom: 55px;
+    }
+
+    .contato-container {
+        gap: 15px;
+    }
+
+    .contato-container .produto {
+        flex: 0 1 200px;
+    }
+
+    .contato-container .produto img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+}
+    }
+
     /* RODAPÉ */
 
-    footer {
-        flex-direction: column;
-        text-align: center;
-    }
+footer {
+    width: 100%;
+    height: 132px;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    background: transparent;
 }
+
+/* FAIXA ROSA */
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background-color: #d50070;
+}
+
+/* LOGO */
+
+.footer-imagem {
+    position: absolute;
+    left: 0;
+    bottom: 75px;
+}
+
+.footer-imagem img {
+    width: 320px;
+    height: auto;
+    display: block;
+}
+
+/* INSTAGRAM */
+
+.footer-instagram {
+    position: absolute;
+    left: 40%;
+    bottom: 26px;
+}
+
+.footer-instagram a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* WHATSAPP */
+
+.footer-whatsapp {
+    position: absolute;
+    left: 67%;
+    bottom: 26px;
+}
+
+.footer-whatsapp a {
+    color: white;
+    font-size: 20px;
+    text-decoration: underline;
+}
+
 
 
 /* =====================================
@@ -703,6 +778,8 @@ footer a:hover {
     .lista-diferenciais li img {
         width: 40px;
         height: 40px;
-        left: -34px;
     }
+
 }
+
+
