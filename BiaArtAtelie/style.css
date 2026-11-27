@@ -323,6 +323,7 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     color: #9400b8;
 }
 
+
 /* CONTEÚDO */
 
 .diferenciais-conteudo {
@@ -335,6 +336,7 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     justify-content: space-between;
     gap: 30px;
 }
+
 
 /* LISTA DE DIFERENCIAIS */
 
@@ -379,6 +381,7 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     text-align: left;
 }
 
+
 /* IMAGEM DA ARTESÃ */
 
 .diferenciais-imagem {
@@ -395,22 +398,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     max-width: 330px;
     height: auto;
     object-fit: contain;
-}
-
-/* =====================================
-   AJUSTES SOMENTE MOBILE
-===================================== */
-
-@media (max-width: 768px) {
-
-    .lista-diferenciais {
-        margin-bottom: 0;
-    }
-
-    .diferenciais-imagem {
-        align-self: flex-end;
-    }
-
 }
 
 
@@ -514,7 +501,7 @@ footer a:hover {
 
 
 /* =====================================
-   RESPONSIVIDADE
+   RESPONSIVIDADE MOBILE
 ===================================== */
 
 @media (max-width: 768px) {
@@ -573,7 +560,7 @@ footer a:hover {
 
     #diferenciais {
         min-height: auto;
-        padding: 30px 20px;
+        padding: 30px 20px 0;
     }
 
     #diferenciais h2 {
@@ -582,10 +569,13 @@ footer a:hover {
     }
 
     .diferenciais-conteudo {
-        min-height: 0;
+        width: 100%;
+        min-height: auto;
+        display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 30px;
+        justify-content: flex-start;
+        gap: 20px;
     }
 
     .lista-diferenciais {
@@ -606,11 +596,27 @@ footer a:hover {
         height: 45px;
     }
 
+    /* ARTESÃ CENTRALIZADA */
+
     .diferenciais-imagem {
         flex: none;
         width: 75%;
         max-width: 280px;
         align-self: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .diferenciais-imagem img {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        object-fit: contain;
+        margin: 0;
     }
 
 
@@ -642,6 +648,7 @@ footer a:hover {
 
 }
 
+
 /* =====================================
    RODAPÉ - SOMENTE DESKTOP
 ===================================== */
@@ -651,10 +658,6 @@ footer a:hover {
     #contato .botao-whatsapp {
         margin-top: 55px;
     }
-
-}
-
-@media (min-width: 769px) {
 
     footer {
         width: 100%;
@@ -719,7 +722,6 @@ footer a:hover {
 }
 
 
-
 /* =====================================
    CELULARES PEQUENOS
 ===================================== */
@@ -746,27 +748,6 @@ footer a:hover {
     .lista-diferenciais li img {
         width: 40px;
         height: 40px;
-    }
-
-    /* LOGO */
-
-    .footer-imagem img {
-        width: 150px;
-    }
-
-    /* LINKS DO RODAPÉ */
-
-    .footer-instagram {
-        left: 6%;
-    }
-
-    .footer-whatsapp {
-        right: 6%;
-    }
-
-    .footer-instagram a,
-    .footer-whatsapp a {
-        font-size: 11px;
     }
 
     /* BOTÃO WHATSAPP */
@@ -886,6 +867,155 @@ footer a:hover {
     }
 
     .navegacao ul li a {
+        font-size: 9px;
+    }
+
+}
+
+
+/* =====================================================
+   AJUSTES FINAIS - SOMENTE MOBILE
+   ARTESÃ + LOGO + LINKS DO RODAPÉ
+===================================================== */
+
+@media (max-width: 768px) {
+
+    /* DIFERENCIAIS - ARTESÃ CENTRALIZADA */
+
+    #diferenciais {
+        min-height: auto;
+        padding: 30px 20px 0;
+    }
+
+    .diferenciais-conteudo {
+        width: 100%;
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .lista-diferenciais {
+        flex: none;
+        width: calc(100% - 25px);
+        margin: 20px 0 0 25px;
+    }
+
+    .diferenciais-imagem {
+        flex: none;
+        width: 75%;
+        max-width: 280px;
+        align-self: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .diferenciais-imagem img {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        object-fit: contain;
+        margin: 0;
+    }
+
+
+    /* RODAPÉ COMPACTO */
+
+    footer {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 58px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(8px, 3vw, 16px);
+        padding: 15px 8px;
+        margin: 0;
+        background-color: #76234f;
+    }
+
+
+    /* LOGO PEQUENA FORA DO RODAPÉ */
+
+    footer .footer {
+        position: absolute;
+        bottom: calc(100% + 5px);
+        left: 3%;
+        width: auto;
+        height: auto;
+        background: transparent;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        z-index: 5;
+    }
+
+    footer .footer-imagem {
+        position: static;
+        transform: none;
+        display: flex;
+        align-items: center;
+    }
+
+    footer .footer-imagem img {
+        display: block;
+        width: 115px;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+
+    /* INSTAGRAM E WHATSAPP LADO A LADO */
+
+    footer .footer-instagram,
+    footer .footer-whatsapp {
+        position: static;
+        display: inline-flex;
+        flex: 0 0 auto;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    footer .footer-instagram a,
+    footer .footer-whatsapp a {
+        color: #ffffff;
+        font-size: clamp(9px, 2.8vw, 11px);
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+}
+
+
+/* =====================================
+   AJUSTE EXTRA PARA CELULARES ESTREITOS
+===================================== */
+
+@media (max-width: 400px) {
+
+    footer {
+        gap: 7px;
+        padding: 14px 4px;
+    }
+
+    footer .footer-imagem img {
+        width: 105px;
+    }
+
+    footer .footer-instagram a,
+    footer .footer-whatsapp a {
         font-size: 9px;
     }
 
