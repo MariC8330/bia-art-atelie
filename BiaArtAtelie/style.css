@@ -626,90 +626,82 @@ footer a:hover {
 
 }
 
-
 /* =====================================
-   RODAPÉ DESKTOP E MOBILE
+   RODAPÉ - SOMENTE DESKTOP
 ===================================== */
 
-@media (max-width: 768px) {
+@media (min-width: 769px) {
+
+    #contato .botao-whatsapp {
+        margin-top: 55px;
+    }
+
+}
+
+@media (min-width: 769px) {
 
     footer {
         width: 100%;
-        height: 190px;
-        position: relative;
+        height: auto;
+        min-height: 0;
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
+        justify-content: center;
         align-items: center;
-        justify-content: flex-end;
+        padding: 20px 5%;
         margin: 0;
-        padding: 0;
-        background: transparent;
+        background-color: #76234f;
+        position: relative;
     }
 
-    /* FAIXA ROSA */
+    /* LOGO FORA DO RODAPÉ */
 
     .footer {
         position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        height: 75px;
-        background-color: #d50070;
+        bottom: 100%;
+        left: 2%;
+        width: auto;
+        height: auto;
+        background: transparent;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
     }
 
-    /* LOGO MENOR E CENTRALIZADA */
-
     .footer-imagem {
-        position: absolute;
-        left: 50%;
-        bottom: 85px;
-        transform: translateX(-50%);
-        z-index: 2;
+        position: static;
+        transform: none;
+        display: flex;
+        align-items: center;
     }
 
     .footer-imagem img {
         display: block;
-        width: 180px;
-        max-width: 100%;
+        width: 250px;
         height: auto;
     }
 
-    /* INSTAGRAM */
+    /* LINKS DO RODAPÉ */
 
-    .footer-instagram {
-        position: absolute;
-        left: 12%;
-        bottom: 25px;
-        z-index: 3;
-    }
-
-    /* WHATSAPP */
-
+    .footer-instagram,
     .footer-whatsapp {
-        position: absolute;
-        right: 12%;
-        left: auto;
-        bottom: 25px;
-        z-index: 3;
+        position: static;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 35px;
     }
 
     .footer-instagram a,
     .footer-whatsapp a {
         color: white;
-        font-size: 13px;
+        font-size: 15px;
         text-decoration: none;
         white-space: nowrap;
     }
 
-    /* BOTÃO ACIMA DA LOGO */
-
-    #contato .botao-whatsapp {
-        position: relative;
-        z-index: 2;
-        margin-bottom: 25px;
-    }
-
 }
+
 
 
 /* =====================================
