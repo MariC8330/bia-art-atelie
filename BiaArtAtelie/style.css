@@ -397,6 +397,13 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     object-fit: contain;
 }
 
+@media (max-width: 768px) {
+
+    .diferenciais-imagem {
+        align-self: center;
+    }
+
+}
 
 /* =====================================
    CONTATO
