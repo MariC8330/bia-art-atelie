@@ -1020,3 +1020,20 @@ footer a:hover {
     }
 
 }
+
+/* =====================================
+   ESPAÇAMENTO ENTRE BOTÃO E LOGO
+   SOMENTE MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    #contato {
+        padding-bottom: 110px;
+    }
+
+    footer .footer {
+        bottom: calc(100% + 5px);
+    }
+
+}
