@@ -303,9 +303,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     scroll-margin-top: 20px;
 }
 
-
-/* TÍTULO */
-
 #diferenciais h2 {
     display: flex;
     flex-direction: column;
@@ -325,9 +322,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
 #diferenciais .titulo-escuro {
     color: #9400b8;
 }
-
-
-/* CONTEÚDO */
 
 .diferenciais-conteudo {
     width: 100%;
@@ -379,9 +373,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     transform: none;
 }
 
-
-/* TEXTO */
-
 .lista-diferenciais li span {
     display: block;
     text-align: left;
@@ -416,9 +407,6 @@ section:not(.inicio):not(#qualidades):not(#diferenciais):not(#contato) h2 {
     background-color: #fff8fc;
     padding: 30px 4%;
 }
-
-
-/* TÍTULO */
 
 #contato .titulo-contato {
     font-family: 'Great Vibes', cursive;
@@ -640,15 +628,19 @@ footer a:hover {
 
 
 /* =====================================
-   RODAPÉ MOBILE
+   RODAPÉ DESKTOP E MOBILE
 ===================================== */
 
 @media (max-width: 768px) {
 
     footer {
         width: 100%;
-        height: 132px;
+        height: 190px;
         position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
         margin: 0;
         padding: 0;
         background: transparent;
@@ -665,46 +657,56 @@ footer a:hover {
         background-color: #d50070;
     }
 
-    /* LOGO */
+    /* LOGO MENOR E CENTRALIZADA */
 
     .footer-imagem {
         position: absolute;
-        left: 0;
-        bottom: 75px;
+        left: 50%;
+        bottom: 85px;
+        transform: translateX(-50%);
+        z-index: 2;
     }
 
     .footer-imagem img {
-        width: 320px;
-        height: auto;
         display: block;
+        width: 180px;
+        max-width: 100%;
+        height: auto;
     }
 
     /* INSTAGRAM */
 
     .footer-instagram {
         position: absolute;
-        left: 40%;
-        bottom: 26px;
-    }
-
-    .footer-instagram a {
-        color: white;
-        font-size: 20px;
-        text-decoration: none;
+        left: 12%;
+        bottom: 25px;
+        z-index: 3;
     }
 
     /* WHATSAPP */
 
     .footer-whatsapp {
         position: absolute;
-        left: 67%;
-        bottom: 26px;
+        right: 12%;
+        left: auto;
+        bottom: 25px;
+        z-index: 3;
     }
 
+    .footer-instagram a,
     .footer-whatsapp a {
         color: white;
-        font-size: 20px;
-        text-decoration: underline;
+        font-size: 13px;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+    /* BOTÃO ACIMA DA LOGO */
+
+    #contato .botao-whatsapp {
+        position: relative;
+        z-index: 2;
+        margin-bottom: 25px;
     }
 
 }
@@ -738,6 +740,34 @@ footer a:hover {
         height: 40px;
     }
 
+    /* LOGO */
+
+    .footer-imagem img {
+        width: 150px;
+    }
+
+    /* LINKS DO RODAPÉ */
+
+    .footer-instagram {
+        left: 6%;
+    }
+
+    .footer-whatsapp {
+        right: 6%;
+    }
+
+    .footer-instagram a,
+    .footer-whatsapp a {
+        font-size: 11px;
+    }
+
+    /* BOTÃO WHATSAPP */
+
+    #contato .botao-whatsapp {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
 }
 
 
@@ -769,8 +799,6 @@ footer a:hover {
         display: none !important;
     }
 
-    /* NAVEGAÇÃO */
-
     .navegacao {
         position: static;
         display: flex !important;
@@ -779,7 +807,7 @@ footer a:hover {
         width: 100%;
     }
 
-    /* LINKS HORIZONTAIS */
+    /* LINKS NA HORIZONTAL */
 
     .navegacao ul,
     .navegacao #menu {
